@@ -1,0 +1,48 @@
+.header{
+    display: flex;
+    
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 40px; /* optional */
+        padding: 20px;
+    
+    align-items: center;
+}
+
+.list ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+margin-left: 200px;
+}
+.logo{
+   margin-left: 50px;
+}
+.main{
+    width: 1200px;
+    height: 100vh;
+    margin: 0 auto;
+    
+        background: linear-gradient(90deg, #FFEFBA 0%, #574f4f 100%);
+    
+
+}
+.contact button{
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    margin-left: 50px;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   
+    }
+
+    .icon{
+        display: flex;
+        margin-left: 50px;
+        gap: 10px;
+    }
